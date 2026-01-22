@@ -1,0 +1,75 @@
+/* file: styles.css */
+
+
+
+
+
+.box{
+  position: absolute;
+padding: 4vw 100vw;
+backdrop-filter:blur(20px) brightness(30%);
+z-index: -1;
+}
+
+
+nav {
+font-size: 10px;
+margin: 0;
+padding: 0;
+
+  
+}
+
+nav > ul{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-block: 0;
+  
+  
+}
+
+nav > ul > li {
+  margin: 0 0.2rem;
+  padding: 0.2rem;
+  display: block;
+  
+}
+
+nav > ul > li:hover{
+  cursor: pointer;
+  
+  
+}
+
+
+li > a {
+  color: #E4E4E4;
+  text-decoration: none;
+}
+
+li > a:hover {
+  color: #E4E4E4;
+  text-decoration: none;
+}
+
+header{
+   position: fixed;
+  width: 100%;
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+align-items: center;
+
+}
+
+
+
+
+
+
+
+.image1{
+  width: 100%;
+  height: 150%;
+}
